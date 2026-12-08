@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import StatsCounter from "@/components/StatsCounter";
 import Ticker from "@/components/Ticker";
 import ProjectCarousel from "@/components/ProjectCarousel";
 import RevealObserver from "@/components/RevealObserver";
@@ -44,7 +43,7 @@ const WHY = [
 const PRICING = [
   {
     key: "landing",
-    price: "€150",
+    price: "€200",
     t: { en: "Landing Page", sq: "Faqe Prezantuese" },
     d: { en: "Perfect for new businesses or product launches. Fast, beautiful, and conversion-focused.", sq: "Ideal për biznese të reja ose lansime produkti. E shpejtë, e bukur dhe e fokusuar në konversion." },
     incl: { en: ["1-page responsive design", "Contact form", "SEO basics", "Delivered in 3 days"], sq: ["Dizajn 1-faqësh responsive", "Formë kontakti", "SEO bazë", "Dorëzim në 3 ditë"] },
@@ -53,7 +52,7 @@ const PRICING = [
   },
   {
     key: "admin",
-    price: "€250",
+    price: "€300",
     t: { en: "Business + Admin", sq: "Biznes + Admin" },
     d: { en: "A full website with a dashboard to manage your content, listings, or bookings yourself.", sq: "Faqe e plotë me panel administrimi për të menaxhuar vetë përmbajtjen, listimet ose rezervimet." },
     incl: { en: ["Multi-page site", "Admin dashboard", "Content management", "SEO optimized", "Mobile ready"], sq: ["Faqe shumë-faqësh", "Panel administrimi", "Menaxhim përmbajtjeje", "SEO e optimizuar", "Gati për mobile"] },
@@ -62,7 +61,7 @@ const PRICING = [
   },
   {
     key: "ecom",
-    price: "€500",
+    price: "€700",
     t: { en: "E-commerce / CRM", sq: "E-commerce / CRM" },
     d: { en: "Full online store or customer management system with payments, orders, and automation.", sq: "Dyqan online i plotë ose sistem menaxhimi klientësh me pagesa, porosi dhe automatizim." },
     incl: { en: ["Product catalog", "Payment integration", "Order management", "Customer accounts", "Analytics"], sq: ["Katalog produktesh", "Integrim pagesash", "Menaxhim porosish", "Llogari klientësh", "Analitikë"] },
@@ -118,9 +117,6 @@ export default function HomePageClient() {
           </div>
         </div>
       </section>
-
-      {/* STATS */}
-      <StatsCounter />
 
       {/* TICKER */}
       <Ticker />
@@ -289,7 +285,7 @@ export default function HomePageClient() {
           </div>
           <div className="faq-list reveal">
             {(lang === "en" ? [
-              { q: "How much does it cost to create a website in Albania?", a: "Prices depend on the scope — a landing page starts from €150, a full business website with admin panel from €250, and an e-commerce store from €500. Custom software and apps are quoted individually. Contact us for a free estimate." },
+              { q: "How much does it cost to create a website in Albania?", a: "Prices depend on the scope — a landing page starts from €200, a full business website with admin panel from €300, and an e-commerce store from €700. Custom software and apps are quoted individually. Contact us for a free estimate." },
               { q: "How long does it take to build a professional website?", a: "Most websites launch within 3–5 days. Simple landing pages can be ready in 3 days. E-commerce stores and custom platforms take 2–4 weeks depending on complexity." },
               { q: "Which is the best web development company in Albania?", a: "ALAR DEV is a top-rated software studio in Tirana with 7+ years of experience, 50+ completed projects, and a 5.0 Google rating. We specialize in websites, mobile apps, and custom software for Albanian and international businesses." },
               { q: "Can you create an online store for my business in Albania?", a: "Yes. We build complete e-commerce stores with product catalog, shopping cart, secure payment integration (card, bank transfer), and order management — fully optimized for the Albanian and Balkan market." },
@@ -297,7 +293,7 @@ export default function HomePageClient() {
               { q: "Do I fully own my website after you build it?", a: "Yes — 100%. You own the source code, domain, hosting, and all data. No monthly platform fees, no lock-in. You can take it to any developer in the future." },
               { q: "Do you build mobile apps for iOS and Android?", a: "Yes. We develop mobile apps for both iOS and Android using Flutter — one codebase, two platforms, and native performance. This reduces cost and time to market significantly." },
             ] : [
-              { q: "Sa kushton krijimi i një website profesional në Shqipëri?", a: "Çmimet varen nga kompleksiteti — një faqe prezantuese fillon nga 150€, një website biznesi me panel administrimi nga 250€, dhe dyqani online nga 500€. Software dhe aplikacione me porosi ofertë individualisht. Na kontaktoni për vlerësim falas." },
+              { q: "Sa kushton krijimi i një website profesional në Shqipëri?", a: "Çmimet varen nga kompleksiteti — një faqe prezantuese fillon nga 200€, një website biznesi me panel administrimi nga 300€, dhe dyqani online nga 700€. Software dhe aplikacione me porosi ofertë individualisht. Na kontaktoni për vlerësim falas." },
               { q: "Sa kohë duhet për të krijuar një website?", a: "Shumica e website-ve lansohen brenda 3–5 ditëve. Faqet prezantuese mund të dorëzohen brenda 3 ditëve. Dyqanet online dhe platformat me porosi marrin 2–4 javë." },
               { q: "Cila është kompania më e mirë e zhvillimit web në Shqipëri?", a: "ALAR DEV është studio software me vlerësim të lartë në Tiranë — 7+ vjet përvojë, 50+ projekte të realizuara dhe vlerësim 5.0 në Google. Specializohemi në website, aplikacione mobile dhe software me porosi." },
               { q: "A mund të krijoni dyqan online për biznesin tim në Shqipëri?", a: "Po. Ndërtojmë dyqane online të plota me katalog produktesh, shportë blerjesh, integrim pagesash të sigurta dhe menaxhim porosish — të optimizuara për tregun shqiptar dhe ballkanik." },

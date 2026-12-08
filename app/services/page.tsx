@@ -30,8 +30,8 @@ const DEV_SERVICES = [
     color: "#06b6d4",
     t: { en: "Business Websites", sq: "Website për Biznes" },
     d: {
-      en: "Professional websites for local businesses. Clean design, fast loading, easy to manage. Starting at €150.",
-      sq: "Website profesionale për biznese lokale. Dizajn modern, ngarkim i shpejtë. Nga €150.",
+      en: "Professional websites for local businesses. Clean design, fast loading, easy to manage. Starting at €200.",
+      sq: "Website profesionale për biznese lokale. Dizajn modern, ngarkim i shpejtë. Nga €200.",
     },
   },
   {

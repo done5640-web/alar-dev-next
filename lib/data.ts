@@ -2,6 +2,26 @@ export type Lang = "en" | "sq";
 
 export const PROJECTS = [
   {
+    id: 10,
+    name: "3DDDI",
+    cat: "Pizzeria & Restaurant",
+    catKey: "Web App",
+    seoTags: ["Restaurant Website", "Digital Menu", "Online Reservations", "Albania"],
+    url: "https://www.3dddi.al",
+    image: "/projects/desktop/3dddi-desktop.webp",
+    imageMobile: "/projects/desktop/3dddi-desktop.webp",
+    desc: {
+      en: "Italian pizzeria & restaurant website in Tirana with a digital menu, online table reservations, Wolt ordering, and Google reviews.",
+      sq: "Faqe për piceri & restorant italian në Tiranë me menu dixhitale, rezervim tavoline online, porosi në Wolt dhe vlerësime Google.",
+    },
+    tech: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+    grad: "linear-gradient(90deg,#16A34A,#22C55E)",
+    long: {
+      en: "3DDDI is an Italian pizzeria and restaurant in Tirana, Albania. We built them a bold, appetite-driven website that turns visitors into guests — with a full digital menu, featured dishes with prices, and one-tap table reservations.\n\nThe site is multilingual (Albanian, English and Italian), links directly to Wolt for delivery, showcases real Google reviews, and is optimized for local search so hungry customers in Tirana find them first.",
+      sq: "3DDDI është një piceri dhe restorant italian në Tiranë. Ndërtuam për ta një faqe të guximshme dhe tërheqëse që i kthen vizitorët në klientë — me menu dixhitale të plotë, pjata të veçuara me çmime dhe rezervim tavoline me një klik.\n\nFaqja është shumëgjuhëshe (shqip, anglisht dhe italisht), lidhet direkt me Wolt për dërgesa, shfaq vlerësime reale nga Google dhe është e optimizuar për kërkimet lokale në Tiranë.",
+    },
+  },
+  {
     id: 1,
     name: "KD Auto Car",
     cat: "Car Rental",

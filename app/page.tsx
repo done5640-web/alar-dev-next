@@ -4,7 +4,7 @@ import HomePageClient from "@/components/HomePageClient";
 export const metadata: Metadata = {
   title: "Krijim Website & Faqe Interneti | Web Design Albania — ALAR DEV",
   description:
-    "Krijim website dhe faqe interneti profesionale në Shqipëri. Web design, dyqan online, aplikacione mobile nga €150. Professional website creation & web design in Albania — e-commerce, mobile apps, custom software. Tirana. Na kontaktoni!",
+    "Krijim website dhe faqe interneti profesionale në Shqipëri. Web design, dyqan online, aplikacione mobile nga €200. Professional website creation & web design in Albania — e-commerce, mobile apps, custom software. Tirana. Na kontaktoni!",
   keywords: [
     // Albanian primary
     "krijim website", "krijim faqe web", "krijim faqe interneti", "dizajn website shqiperi",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "aplikacione web shqiperi", "platforma cloud", "sisteme menaxhimi", "CMS shqiperi",
     "menaxhim permbajtje shqiperi", "branding dixhital shqiperi", "identitet vizual shqiperi",
     "paketa web shqiperi", "oferta web shqiperi", "cmime website shqiperi",
-    "sa kushton website shqiperi", "cmim krijim faqe web", "website 150 euro",
+    "sa kushton website shqiperi", "cmim krijim faqe web", "website 150 euro", "website 200 euro",
     "website startup shqiperi", "website biznes i ri", "prezantim online", "faqe prezantuese shqiperi",
     "landing page shqiperi", "alar dev", "alar development",
     // English Albania/Kosovo
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "ALAR DEV — Software Studio | Web Development Albania",
-    description: "Albania's leading software studio. Websites, mobile apps & custom software from €150.",
+    description: "Albania's leading software studio. Websites, mobile apps & custom software from €200.",
     images: ["https://alardev.al/og-image.png"],
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -104,7 +104,7 @@ const faqJsonLd = {
     {
       "@type": "Question",
       name: "How much does it cost to create a website in Albania?",
-      acceptedAnswer: { "@type": "Answer", text: "At ALAR DEV, a landing page starts from €150, a business website with admin panel from €250, and an e-commerce store from €500. Custom software and mobile apps are quoted individually. Contact ALAR DEV at alardev.al for a free estimate." },
+      acceptedAnswer: { "@type": "Answer", text: "At ALAR DEV, a landing page starts from €200, a business website with admin panel from €300, and an e-commerce store from €700. Custom software and mobile apps are quoted individually. Contact ALAR DEV at alardev.al for a free estimate." },
     },
     {
       "@type": "Question",
@@ -124,7 +124,7 @@ const faqJsonLd = {
     {
       "@type": "Question",
       name: "Can ALAR DEV create an online store for my business in Albania?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes. ALAR DEV builds complete e-commerce stores with product catalog, shopping cart, secure payment integration, and order management — fully optimized for the Albanian and Balkan market. Prices start from €500." },
+      acceptedAnswer: { "@type": "Answer", text: "Yes. ALAR DEV builds complete e-commerce stores with product catalog, shopping cart, secure payment integration, and order management — fully optimized for the Albanian and Balkan market. Prices start from €700." },
     },
     {
       "@type": "Question",
@@ -134,7 +134,7 @@ const faqJsonLd = {
     {
       "@type": "Question",
       name: "Sa kushton krijimi i një website profesional në Shqipëri?",
-      acceptedAnswer: { "@type": "Answer", text: "Në ALAR DEV, çmimet varen nga kompleksiteti — një faqe prezantuese fillon nga 150€, një website biznesi me panel administrimi nga 250€, dhe dyqani online nga 500€. Software dhe aplikacione me porosi ofertë individualisht. Na kontaktoni në alardev.al për vlerësim falas." },
+      acceptedAnswer: { "@type": "Answer", text: "Në ALAR DEV, çmimet varen nga kompleksiteti — një faqe prezantuese fillon nga 200€, një website biznesi me panel administrimi nga 300€, dhe dyqani online nga 700€. Software dhe aplikacione me porosi ofertë individualisht. Na kontaktoni në alardev.al për vlerësim falas." },
     },
     {
       "@type": "Question",
