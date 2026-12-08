@@ -7,7 +7,9 @@ import type { Lang } from "@/lib/data";
 
 type Project = (typeof PROJECTS)[number];
 
-const FEATURED_IDS = [10, 7, 8, 5, 3, 4, 2, 1, 6];
+// Preferred order; any project not listed here is appended automatically so every project shows.
+const FEATURED_IDS = [10, 7, 9, 8, 5, 3, 4, 2, 1, 6];
+const ORDERED_IDS = [...FEATURED_IDS, ...PROJECTS.map((p) => p.id).filter((id) => !FEATURED_IDS.includes(id))];
 
 export default function ProjectCarousel() {
   const { lang } = useLang();
@@ -15,7 +17,7 @@ export default function ProjectCarousel() {
   const [animating, setAnimating] = useState(false);
   const touchStartX = useRef(0);
 
-  const items = FEATURED_IDS.map((id) => PROJECTS.find((p) => p.id === id)!).filter(Boolean);
+  const items = ORDERED_IDS.map((id) => PROJECTS.find((p) => p.id === id)!).filter(Boolean);
   const total = items.length;
 
   const go = useCallback((dir: 1 | -1) => {
